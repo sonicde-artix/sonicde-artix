@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=sonic-silver-icons
-pkgver=6.31.0
+pkgver=6.31.0.2
 pkgrel=1
 pkgdesc='Silver icon theme'
 arch=('x86_64')
@@ -27,7 +27,7 @@ replaces=('sonic-frameworks-silver-icons')
 options=('!debug')
 groups=('sonicde-frameworks')
 source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('58a61e6c1c2508848a8c3a8703c46a1024d7b087d5bd30ca6c15eebdd8f6c59a')
+sha256sums=('8e38205e317f2ec5cded6300eb39b2aeba4d2f04db22b575a04947fb4436099d')
 
 build() {
 	cmake -B build -S "$pkgname-$pkgver" \
