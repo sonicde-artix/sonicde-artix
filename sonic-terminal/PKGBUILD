@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=sonic-terminal
-pkgver=26.08.3.1
+pkgver=26.08.3.2
 pkgrel=1
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-terminal'
@@ -63,7 +63,7 @@ groups=(
 	'sonicde-utilities'
 )
 source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('1c935934832ada9d072fd9ca7c84316ae0cd105d6aabc651788c1f205383bf09')
+sha256sums=('36ea2418e728869127b426f5148d43dc1643268f6e809820f24f5d24dbb5d3d2')
 
 build() {
 	cmake -B build -S "$pkgname-$pkgver" \

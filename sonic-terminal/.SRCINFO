@@ -1,6 +1,6 @@
 pkgbase = sonic-terminal
 	pkgdesc = SonicDE terminal emulator
-	pkgver = 26.08.3.1
+	pkgver = 26.08.3.2
 	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-terminal
 	arch = x86_64
@@ -49,7 +49,7 @@ pkgbase = sonic-terminal
 	optdepends = keditbookmarks: to manage bookmarks
 	provides = konsole
 	conflicts = konsole
-	source = sonic-terminal-26.08.3.1.tar.gz::https://github.com/Sonic-DE/sonic-terminal/archive/refs/tags/26.08.3.1.tar.gz
-	sha256sums = 1c935934832ada9d072fd9ca7c84316ae0cd105d6aabc651788c1f205383bf09
+	source = sonic-terminal-26.08.3.2.tar.gz::https://github.com/Sonic-DE/sonic-terminal/archive/refs/tags/26.08.3.2.tar.gz
+	sha256sums = 36ea2418e728869127b426f5148d43dc1643268f6e809820f24f5d24dbb5d3d2
 
 pkgname = sonic-terminal
