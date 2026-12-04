@@ -5,7 +5,7 @@
 
 pkgname=sonic-frameworks-settings-utils
 pkgver=6.31.0
-pkgrel=1
+pkgrel=2
 pkgdesc='Utilities for interacting with the Sonic configuration system'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-settings-utils'
