@@ -2,7 +2,7 @@
 
 pkgname=sonic-frameworks-ipc
 pkgver=6.31.0
-pkgrel=1
+pkgrel=2
 pkgdesc='Peer-to-peer inter-process communication over Unix domain sockets for SonicDE'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-ipc'
