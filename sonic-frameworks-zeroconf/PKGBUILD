@@ -5,7 +5,7 @@
 
 pkgname=sonic-frameworks-zeroconf
 pkgver=6.31.0
-pkgrel=1
+pkgrel=2
 pkgdesc='Abstraction to system DNSSD features'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-zeroconf'
