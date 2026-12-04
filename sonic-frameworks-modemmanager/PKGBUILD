@@ -4,7 +4,7 @@
 
 pkgname=sonic-frameworks-modemmanager
 pkgver=6.31.0.1
-pkgrel=1
+pkgrel=2
 pkgdesc='Qt wrapper for ModemManager DBus API'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-modemmanager'
