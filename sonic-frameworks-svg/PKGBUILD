@@ -3,7 +3,7 @@
 
 pkgname=sonic-frameworks-svg
 pkgver=6.31.0.1
-pkgrel=1
+pkgrel=2
 pkgdesc='Components for handling SVGs'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-svg'
