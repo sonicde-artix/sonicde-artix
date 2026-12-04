@@ -1,7 +1,7 @@
 pkgbase = sonic-interface-libraries
 	pkgdesc = SonicDE library and runtime components
 	pkgver = 6.8.2
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-interface-libraries
 	arch = x86_64
 	groups = sonicde

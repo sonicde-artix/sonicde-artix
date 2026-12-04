@@ -1,7 +1,7 @@
 pkgbase = sonic-frameworks-text-codec
 	pkgdesc = Provide a collection of methods to manipulate strings using various encodings
 	pkgver = 6.31.0
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-frameworks-text-codec
 	arch = x86_64
 	groups = sonicde-frameworks

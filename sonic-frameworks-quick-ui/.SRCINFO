@@ -1,7 +1,7 @@
 pkgbase = sonic-frameworks-quick-ui
 	pkgdesc = A QtQuick based components set
 	pkgver = 6.31.0.2
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-frameworks-quick-ui
 	arch = x86_64
 	groups = sonicde-frameworks

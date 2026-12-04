@@ -1,7 +1,7 @@
 pkgbase = sonic-frameworks-text-editor
 	pkgdesc = Advanced embeddable text editor
 	pkgver = 6.31.0
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-frameworks-text-editor
 	arch = x86_64
 	groups = sonicde-frameworks

@@ -1,7 +1,7 @@
 pkgbase = sonic-frameworks-crash-handler
 	pkgdesc = Support for application crash analysis and bug report from apps
 	pkgver = 6.31.0.1
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-frameworks-crash-handler
 	arch = x86_64
 	groups = sonicde-frameworks

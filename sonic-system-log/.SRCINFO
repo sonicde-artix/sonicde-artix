@@ -1,7 +1,7 @@
 pkgbase = sonic-system-log
 	pkgdesc = System log viewer tool
 	pkgver = 26.08.3
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-system-log
 	arch = x86_64
 	groups = sonicde-applications

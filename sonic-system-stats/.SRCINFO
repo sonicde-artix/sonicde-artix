@@ -1,7 +1,7 @@
 pkgbase = sonic-system-stats
 	pkgdesc = A plugin based system monitoring daemon
 	pkgver = 6.8.2
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-system-stats
 	arch = x86_64
 	groups = sonicde

@@ -1,7 +1,7 @@
 pkgbase = sonic-frameworks-status-notification
 	pkgdesc = Implementation of Status Notifier Items
 	pkgver = 6.31.0.1
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-frameworks-status-notification
 	arch = x86_64
 	groups = sonicde-frameworks

@@ -1,7 +1,7 @@
 pkgbase = sonic-dr-robotnik
 	pkgdesc = The SonicDE crash handler
 	pkgver = 6.8.2
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-dr-robotnik
 	arch = x86_64
 	groups = sonicde
