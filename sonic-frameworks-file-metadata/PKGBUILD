@@ -5,7 +5,7 @@
 
 pkgname=sonic-frameworks-file-metadata
 pkgver=6.31.0
-pkgrel=1
+pkgrel=2
 pkgdesc='A library for extracting file metadata'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-file-metadata'

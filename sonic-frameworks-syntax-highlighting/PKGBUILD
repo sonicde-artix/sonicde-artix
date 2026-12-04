@@ -4,7 +4,7 @@
 
 pkgname=sonic-frameworks-syntax-highlighting
 pkgver=6.31.0
-pkgrel=1
+pkgrel=2
 pkgdesc='Syntax highlighting engine for structured text and code'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-syntax-highlighting'

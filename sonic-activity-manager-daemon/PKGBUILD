@@ -4,7 +4,7 @@
 
 pkgname=sonic-activity-manager-daemon
 pkgver=6.8.2
-pkgrel=1
+pkgrel=2
 pkgdesc='System service to manage user activities and track the usage patterns'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-activity-manager-daemon'

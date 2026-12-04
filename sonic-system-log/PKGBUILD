@@ -7,7 +7,7 @@
 
 pkgname=sonic-system-log
 pkgver=26.08.3
-pkgrel=1
+pkgrel=2
 pkgdesc='System log viewer tool'
 url='https://github.com/Sonic-DE/sonic-system-log'
 arch=('x86_64')

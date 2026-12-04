@@ -5,7 +5,7 @@
 
 pkgname=sonic-frameworks-internationalization
 pkgver=6.31.0
-pkgrel=1
+pkgrel=2
 pkgdesc='Advanced internationalization framework'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-internationalization'

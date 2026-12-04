@@ -5,7 +5,7 @@
 
 pkgname=sonic-frameworks-notifications
 pkgver=6.31.0.1
-pkgrel=1
+pkgrel=2
 pkgdesc='Abstraction for system notifications'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-notifications'

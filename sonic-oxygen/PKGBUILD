@@ -10,7 +10,7 @@ pkgname=(
 )
 pkgdesc='SonicDE Oxygen style'
 pkgver=6.8.2
-pkgrel=1
+pkgrel=2
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-oxygen'
 license=('LGPL-2.0-or-later')

@@ -5,7 +5,7 @@
 
 pkgname=sonic-frameworks-xml-gui
 pkgver=6.31.0.1
-pkgrel=1
+pkgrel=2
 pkgdesc='User configurable main windows'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-xml-gui'

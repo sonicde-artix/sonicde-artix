@@ -5,7 +5,7 @@
 
 pkgname=sonic-frameworks-qt-integration
 pkgver=6.31.0
-pkgrel=1
+pkgrel=2
 pkgdesc='Framework providing components to allow applications to integrate with a SonicDE Workspace'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-qt-integration'

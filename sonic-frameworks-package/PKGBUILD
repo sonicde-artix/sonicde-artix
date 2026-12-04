@@ -6,7 +6,7 @@
 
 pkgname=sonic-frameworks-package
 pkgver=6.31.0
-pkgrel=1
+pkgrel=2
 pkgdesc='Framework that lets applications manage user installable packages of non-binary assets'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-package'

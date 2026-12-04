@@ -5,7 +5,7 @@
 
 pkgname=sonic-write-daemon
 pkgver=6.8.2
-pkgrel=1
+pkgrel=2
 pkgdesc='SonicDE daemon listening for wall and write messages'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-write-daemon'

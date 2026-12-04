@@ -5,7 +5,7 @@
 
 pkgname=sonic-frameworks-ui-components
 pkgver=6.31.0
-pkgrel=1
+pkgrel=2
 pkgdesc='Document centric plugin system'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-ui-components'

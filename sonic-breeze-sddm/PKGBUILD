@@ -2,7 +2,7 @@
 
 pkgname=sonic-breeze-sddm
 pkgver=6.8.2
-pkgrel=1
+pkgrel=2
 pkgdesc="Sonic Breeze SDDM Theme"
 arch=(x86_64)
 url='https://github.com/Sonic-DE/sonic-breeze-sddm'

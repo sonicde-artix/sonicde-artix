@@ -5,7 +5,7 @@
 
 pkgname=sonic-frameworks-image-formats
 pkgver=6.31.0
-pkgrel=1
+pkgrel=2
 pkgdesc='Image format plugins for Qt 6'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-image-formats'
