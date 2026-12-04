@@ -3,7 +3,7 @@
 
 pkgname=sonic-accounts-integration
 pkgver=26.08.3
-pkgrel=1
+pkgrel=2
 pkgdesc='Online account management system and its SonicDE integration components'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-accounts-integration'
