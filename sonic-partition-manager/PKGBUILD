@@ -5,7 +5,7 @@
 
 pkgname=sonic-partition-manager
 pkgver=26.08.3
-pkgrel=1
+pkgrel=2
 pkgdesc='A SonicDE utility that allows you to manage disks, partitions, and file systems'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-partition-manager'
