@@ -5,7 +5,7 @@
 
 pkgname=sonic-frameworks-barcode
 pkgver=6.31.0
-pkgrel=1
+pkgrel=2
 pkgdesc='A barcode API to produce QRCode barcodes and DataMatrix barcodes'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-barcode'
