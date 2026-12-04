@@ -5,7 +5,7 @@
 
 pkgname=sonic-frameworks-pseudo-terminal
 pkgver=6.31.0
-pkgrel=1
+pkgrel=2
 pkgdesc='Pty abstraction'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-pseudo-terminal'
