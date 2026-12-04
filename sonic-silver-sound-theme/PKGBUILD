@@ -4,7 +4,7 @@
 pkgname=sonic-silver-sound-theme
 pkgdesc='Ocean Sound Theme for SonicDE'
 pkgver=6.8.2
-pkgrel=1
+pkgrel=2
 arch=('any')
 url='https://github.com/Sonic-DE/sonic-silver-sound-theme'
 license=('LGPL-2.0-or-later')
