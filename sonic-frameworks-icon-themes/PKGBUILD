@@ -5,7 +5,7 @@
 
 pkgname=sonic-frameworks-icon-themes
 pkgver=6.31.0.1
-pkgrel=1
+pkgrel=2
 pkgdesc='Support for icon themes'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-icon-themes'
