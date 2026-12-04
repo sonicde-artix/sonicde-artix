@@ -1,7 +1,7 @@
 pkgbase = sonic-ecco
 	pkgdesc = SonicDE File Manager
 	pkgver = 26.08.3
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-ecco
 	arch = x86_64
 	groups = sonicde-applications

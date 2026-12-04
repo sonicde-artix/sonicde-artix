@@ -1,7 +1,7 @@
 pkgbase = sonic-frameworks-logging
 	pkgdesc = Logging library for SonicDE with per-program log files and journald support
 	pkgver = 6.31.0
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-frameworks-logging
 	arch = x86_64
 	groups = sonicde-frameworks

@@ -1,7 +1,7 @@
 pkgbase = sonic-frameworks-networkmanager
 	pkgdesc = Qt wrapper for NetworkManager API
 	pkgver = 6.31.0
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-frameworks-networkmanager
 	arch = x86_64
 	groups = sonicde-frameworks

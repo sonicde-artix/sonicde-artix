@@ -1,7 +1,7 @@
 pkgbase = sonic-frameworks-ipc
 	pkgdesc = Peer-to-peer inter-process communication over Unix domain sockets for SonicDE
 	pkgver = 6.31.0
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-frameworks-ipc
 	arch = x86_64
 	groups = sonicde-frameworks

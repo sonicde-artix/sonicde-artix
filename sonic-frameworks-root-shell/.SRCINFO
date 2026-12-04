@@ -1,7 +1,7 @@
 pkgbase = sonic-frameworks-root-shell
 	pkgdesc = Integration with su for elevated privileges
 	pkgver = 6.31.0
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-frameworks-root-shell
 	arch = x86_64
 	groups = sonicde-frameworks

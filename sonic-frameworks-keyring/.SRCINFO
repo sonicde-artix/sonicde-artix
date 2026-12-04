@@ -1,7 +1,7 @@
 pkgbase = sonic-frameworks-keyring
 	pkgdesc = Secure and unified container for user passwords
 	pkgver = 6.31.0
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-frameworks-keyring
 	arch = x86_64
 	groups = sonicde-frameworks

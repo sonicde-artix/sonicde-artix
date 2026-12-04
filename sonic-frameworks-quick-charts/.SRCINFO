@@ -1,7 +1,7 @@
 pkgbase = sonic-frameworks-quick-charts
 	pkgdesc = A QtQuick plugin providing high-performance charts
 	pkgver = 6.31.0
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-frameworks-quick-charts
 	arch = x86_64
 	groups = sonicde-frameworks

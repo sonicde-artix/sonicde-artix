@@ -1,7 +1,7 @@
 pkgbase = sonic-frameworks-syntax-highlighting
 	pkgdesc = Syntax highlighting engine for structured text and code
 	pkgver = 6.31.0
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-frameworks-syntax-highlighting
 	arch = x86_64
 	groups = sonicde-frameworks

@@ -1,7 +1,7 @@
 pkgbase = sonic-frameworks-archive
 	pkgdesc = Qt addon providing access to numerous types of archives
 	pkgver = 6.31.0
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-frameworks-archive
 	arch = x86_64
 	groups = sonicde-frameworks

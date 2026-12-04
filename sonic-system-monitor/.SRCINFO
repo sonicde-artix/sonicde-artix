@@ -1,7 +1,7 @@
 pkgbase = sonic-system-monitor
 	pkgdesc = An interface for monitoring system sensors, process information and other system resources
 	pkgver = 6.8.2
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-system-monitor
 	arch = x86_64
 	groups = sonicde

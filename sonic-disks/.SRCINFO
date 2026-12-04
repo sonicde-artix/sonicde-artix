@@ -1,7 +1,7 @@
 pkgbase = sonic-disks
 	pkgdesc = Monitors S.M.A.R.T. capable devices for imminent failure
 	pkgver = 6.8.2
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-disks
 	arch = x86_64
 	groups = sonicde

@@ -1,7 +1,7 @@
 pkgbase = sonic-frameworks-addons-downloader
 	pkgdesc = Support for downloading application assets from the network
 	pkgver = 6.31.0
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Sonic-DE/sonic-frameworks-addons-downloader
 	arch = x86_64
 	groups = sonicde-frameworks
