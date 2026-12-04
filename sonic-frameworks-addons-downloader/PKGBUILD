@@ -5,7 +5,7 @@
 
 pkgname=sonic-frameworks-addons-downloader
 pkgver=6.31.0
-pkgrel=1
+pkgrel=2
 pkgdesc='Support for downloading application assets from the network'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-addons-downloader'
