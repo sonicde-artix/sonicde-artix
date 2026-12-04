@@ -3,7 +3,7 @@
 
 pkgname=sonic-pulseaudio-library
 pkgver=1.8.1
-pkgrel=1
+pkgrel=2
 pkgdesc='Qt bindings for libpulse'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-pulseaudio-library'
