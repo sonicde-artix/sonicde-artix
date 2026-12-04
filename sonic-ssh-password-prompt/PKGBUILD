@@ -6,7 +6,7 @@
 
 pkgname=sonic-ssh-password-prompt
 pkgver=6.8.2
-pkgrel=1
+pkgrel=2
 pkgdesc='ssh-add helper that uses the Sonic keyring and kpassworddialog'
 url='https://github.com/Sonic-DE/sonic-ssh-password-prompt'
 license=('GPL-2.0-or-later')
