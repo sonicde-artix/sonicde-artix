@@ -6,7 +6,7 @@
 pkgname=sonic-oxygen-sounds
 pkgdesc='The Oxygen Sound Theme'
 pkgver=6.8.2
-pkgrel=1
+pkgrel=2
 arch=('any')
 url='https://github.com/Sonic-DE/sonic-oxygen-sounds'
 license=('LGPL-2.0-or-later')
