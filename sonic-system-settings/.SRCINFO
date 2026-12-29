@@ -1,7 +1,7 @@
 pkgbase = sonic-system-settings
 	pkgdesc = SonicDE system manager for hardware, software, and workspaces
-	pkgver = 6.8.2
-	pkgrel = 2
+	pkgver = 6.8.4
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-system-settings
 	arch = x86_64
 	groups = sonicde
@@ -34,7 +34,7 @@ pkgbase = sonic-system-settings
 	depends = sonic-frameworks-xml-gui
 	provides = systemsettings
 	conflicts = systemsettings
-	source = sonic-system-settings-6.8.2.tar.gz::https://github.com/Sonic-DE/sonic-system-settings/archive/refs/tags/6.8.2.tar.gz
-	sha256sums = d38c2fd4851cf4046949ca45cb689e7f3303f7368fb9a9af2ef45234536ff4b5
+	source = sonic-system-settings-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-system-settings/archive/refs/tags/6.8.4.tar.gz
+	sha256sums = 7c4c9feb7389cca4cf142fb899ad2b61c16522cb63bc6b2bc68d10287d0b2375
 
 pkgname = sonic-system-settings
