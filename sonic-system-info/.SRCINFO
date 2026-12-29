@@ -1,7 +1,7 @@
 pkgbase = sonic-system-info
 	pkgdesc = A utility that provides information about a computer system
-	pkgver = 6.8.2
-	pkgrel = 2
+	pkgver = 6.8.4
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-system-info
 	arch = x86_64
 	groups = sonicde
@@ -44,7 +44,7 @@ pkgbase = sonic-system-info
 	optdepends = sonic-disks: SMART devices health monitor
 	provides = kinfocenter
 	conflicts = kinfocenter
-	source = sonic-system-info-6.8.2.tar.gz::https://github.com/Sonic-DE/sonic-system-info/archive/refs/tags/6.8.2.tar.gz
-	sha256sums = a8e7532668562e4d3f4b4d0526d64a7a832f2a3647fa4def0d6de7b648d2c0d2
+	source = sonic-system-info-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-system-info/archive/refs/tags/6.8.4.tar.gz
+	sha256sums = fb4f4b80875803a8f56bfda513e9bdeb02412f336b795fe4bf98fca367d5e13b
 
 pkgname = sonic-system-info
