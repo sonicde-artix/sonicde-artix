@@ -1,7 +1,7 @@
 pkgbase = sonic-drawing-tablet
 	pkgdesc = GUI for Wacom Linux drivers that supports different button/pen layout profiles
-	pkgver = 6.8.2
-	pkgrel = 2
+	pkgver = 6.8.4
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-drawing-tablet
 	arch = x86_64
 	groups = sonicde
@@ -35,7 +35,7 @@ pkgbase = sonic-drawing-tablet
 	conflicts = kcm-wacomtablet
 	conflicts = wacomtablet
 	replaces = kcm-wacomtablet
-	source = sonic-drawing-tablet-6.8.2.tar.gz::https://github.com/Sonic-DE/sonic-drawing-tablet/archive/refs/tags/6.8.2.tar.gz
-	sha256sums = 832694ee27d8bbe55cd05b099811d2aa15ab5648fbfc289895fab5a5af942d8a
+	source = sonic-drawing-tablet-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-drawing-tablet/archive/refs/tags/6.8.4.tar.gz
+	sha256sums = 994ffdafa64e24ceca32f04288069bf833370c80d97250b9ddfa82fa92813833
 
 pkgname = sonic-drawing-tablet
