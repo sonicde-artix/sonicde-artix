@@ -1,7 +1,7 @@
 pkgbase = sonic-keybind-daemon
 	pkgdesc = Daemon providing Global Keyboard Shortcut (Accelerator) functionality
-	pkgver = 6.8.2
-	pkgrel = 2
+	pkgver = 6.8.4
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-keybind-daemon
 	arch = x86_64
 	groups = sonicde
@@ -25,7 +25,7 @@ pkgbase = sonic-keybind-daemon
 	depends = xcb-util-keysyms
 	provides = kglobalacceld
 	conflicts = kglobalacceld
-	source = sonic-keybind-daemon-6.8.2.tar.gz::https://github.com/Sonic-DE/sonic-keybind-daemon/archive/refs/tags/6.8.2.tar.gz
-	sha256sums = 6d7f5d2bc20a5bfb300a3b77cd99a820faca207de8da3bb6c91799065d0415c4
+	source = sonic-keybind-daemon-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-keybind-daemon/archive/refs/tags/6.8.4.tar.gz
+	sha256sums = 3507e9c49d32820a79962ad3fd7c070fb5513b2e21fbd0085931d3bf8b565815
 
 pkgname = sonic-keybind-daemon

@@ -2,8 +2,8 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=sonic-keybind-daemon
-pkgver=6.8.2
-pkgrel=2
+pkgver=6.8.4
+pkgrel=1
 pkgdesc='Daemon providing Global Keyboard Shortcut (Accelerator) functionality'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-keybind-daemon'
@@ -31,7 +31,7 @@ provides=('kglobalacceld')
 conflicts=('kglobalacceld')
 groups=('sonicde')
 source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('6d7f5d2bc20a5bfb300a3b77cd99a820faca207de8da3bb6c91799065d0415c4')
+sha256sums=('3507e9c49d32820a79962ad3fd7c070fb5513b2e21fbd0085931d3bf8b565815')
 
 build() {
 	cmake -B build -S "$pkgname-$pkgver" \
