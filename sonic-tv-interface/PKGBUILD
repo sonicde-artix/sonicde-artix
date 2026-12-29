@@ -4,8 +4,8 @@
 : "${USE_SYSTEMD:=1}"
 
 pkgname=sonic-tv-interface
-pkgver=6.8.2
-pkgrel=2
+pkgver=6.8.4
+pkgrel=1
 pkgdesc='SonicDE interface for TVs'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-tv-interface'
@@ -61,7 +61,7 @@ provides=('plasma-bigscreen')
 conflicts=('plasma-bigscreen')
 groups=('sonicde')
 source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('c2b9ffc4e7c057ce2a8e08721b44fe1faae4196563dcce60edccb069fc90c2a0')
+sha256sums=('33a48ea89433bfbe38766c678e5392aae0d0ac0c77f0a99b4eadcd489eb104d1')
 
 build() {
 	cmake -B build -S "$pkgname-$pkgver" \
