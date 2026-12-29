@@ -1,7 +1,7 @@
 pkgbase = sonic-frameworks-spell-check
 	pkgdesc = Spelling framework for Qt
-	pkgver = 6.31.0.1
-	pkgrel = 2
+	pkgver = 6.33.0
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-frameworks-spell-check
 	arch = x86_64
 	groups = sonicde-frameworks
@@ -25,7 +25,7 @@ pkgbase = sonic-frameworks-spell-check
 	optdepends = qt6-declarative: QML bindings
 	provides = sonnet
 	conflicts = sonnet
-	source = sonic-frameworks-spell-check-6.31.0.1.tar.gz::https://github.com/Sonic-DE/sonic-frameworks-spell-check/archive/refs/tags/6.31.0.1.tar.gz
-	sha256sums = 8390a5f3e49b695df78971d7597ada8373f131bac89446137fa9177c19b66848
+	source = sonic-frameworks-spell-check-6.33.0.tar.gz::https://github.com/Sonic-DE/sonic-frameworks-spell-check/archive/refs/tags/6.33.0.tar.gz
+	sha256sums = 56bd077f4dc97cab7001a4e15a07deee90608904d9a47e4f0aaee5fe073fb44b
 
 pkgname = sonic-frameworks-spell-check
