@@ -5,8 +5,8 @@
 : "${USE_SYSTEMD:=1}"
 
 pkgname=sonic-mobile-interface
-pkgver=6.8.2
-pkgrel=2
+pkgver=6.8.4
+pkgrel=1
 pkgdesc='SonicDE interface for mobile devices'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-mobile-interface'
@@ -72,7 +72,7 @@ provides=('plasma-mobile')
 conflicts=('plasma-mobile')
 groups=('sonicde')
 source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('5303977776b8a5a6c53e592839fce86176064b7dd270bba804b5bb3bbb77b76f')
+sha256sums=('ae984cadbc03cb38823843564e92039d481fc84f8d94ee4050fb7234e4d921ba')
 
 build() {
 	cmake -B build -S "$pkgname-$pkgver"
