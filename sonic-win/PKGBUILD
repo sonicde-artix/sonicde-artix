@@ -6,8 +6,8 @@
 : "${USE_SYSTEMD:=1}"
 
 pkgname=sonic-win
-pkgver=6.8.2
-pkgrel=3
+pkgver=6.8.4
+pkgrel=1
 pkgdesc='An easy to use, but flexible, X Window Manager'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-win'
@@ -83,7 +83,7 @@ conflicts=('kwin-x11')
 groups=('sonicde')
 source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
 install="$pkgname.install"
-sha256sums=('778876f16526f1f75c510445a30c3446cb2777e0711f398d1b3dd1240c9ee567')
+sha256sums=('3df19e944e2cdef2f85262a5ccaf7f6923117109e4c2edee037fafbf49296454')
 
 build() {
 	cmake -B build -S "$pkgname-$pkgver" \

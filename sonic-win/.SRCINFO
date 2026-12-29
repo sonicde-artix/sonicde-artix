@@ -1,7 +1,7 @@
 pkgbase = sonic-win
 	pkgdesc = An easy to use, but flexible, X Window Manager
-	pkgver = 6.8.2
-	pkgrel = 3
+	pkgver = 6.8.4
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-win
 	install = sonic-win.install
 	arch = x86_64
@@ -66,7 +66,7 @@ pkgbase = sonic-win
 	depends = xcb-util-wm
 	provides = kwin-x11
 	conflicts = kwin-x11
-	source = sonic-win-6.8.2.tar.gz::https://github.com/Sonic-DE/sonic-win/archive/refs/tags/6.8.2.tar.gz
-	sha256sums = 778876f16526f1f75c510445a30c3446cb2777e0711f398d1b3dd1240c9ee567
+	source = sonic-win-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-win/archive/refs/tags/6.8.4.tar.gz
+	sha256sums = 3df19e944e2cdef2f85262a5ccaf7f6923117109e4c2edee037fafbf49296454
 
 pkgname = sonic-win
