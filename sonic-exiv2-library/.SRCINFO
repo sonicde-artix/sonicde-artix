@@ -1,7 +1,7 @@
 pkgbase = sonic-exiv2-library
 	pkgdesc = A library to manipulate pictures metadata
-	pkgver = 26.08.3
-	pkgrel = 2
+	pkgver = 26.12.0
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-exiv2-library
 	arch = x86_64
 	groups = sonicde
@@ -15,7 +15,7 @@ pkgbase = sonic-exiv2-library
 	depends = qt6-base
 	provides = libkexiv2
 	conflicts = libkexiv2
-	source = sonic-exiv2-library-26.08.3.tar.gz::https://github.com/Sonic-DE/sonic-exiv2-library/archive/refs/tags/26.08.3.tar.gz
-	sha256sums = 42798da6835e39f1c799f7b3e04d75c6d5fd84208c51271c6ae1bd653199f140
+	source = sonic-exiv2-library-26.12.0.tar.gz::https://github.com/Sonic-DE/sonic-exiv2-library/archive/refs/tags/26.12.0.tar.gz
+	sha256sums = 1470880e961efc473fc2da91c9b7236b73a20d7f286cb63da870a8f473167305
 
 pkgname = sonic-exiv2-library
