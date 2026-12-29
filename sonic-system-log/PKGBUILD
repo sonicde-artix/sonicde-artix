@@ -6,8 +6,8 @@
 : "${USE_SYSTEMD:=1}"
 
 pkgname=sonic-system-log
-pkgver=26.08.3
-pkgrel=2
+pkgver=26.12.0
+pkgrel=1
 pkgdesc='System log viewer tool'
 url='https://github.com/Sonic-DE/sonic-system-log'
 arch=('x86_64')
@@ -46,7 +46,7 @@ groups=(
 	'sonicde-system'
 )
 source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('8f48b226e38e6b208033899aa7acebc32546c0cadeec7f086f0be6b8d576c2de')
+sha256sums=('b71cc6984a9adc6dd94f46e6479b594e2db09b1dd9c9360aea8ebf40e4cfbd48')
 
 build() {
 	cmake -B build -S "$pkgname-$pkgver" \
