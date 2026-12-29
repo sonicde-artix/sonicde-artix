@@ -1,7 +1,7 @@
 pkgbase = sonic-frameworks-crash-handler
 	pkgdesc = Support for application crash analysis and bug report from apps
-	pkgver = 6.31.0.1
-	pkgrel = 2
+	pkgver = 6.33.0
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-frameworks-crash-handler
 	arch = x86_64
 	groups = sonicde-frameworks
@@ -19,7 +19,7 @@ pkgbase = sonic-frameworks-crash-handler
 	optdepends = sonic-dr-robotnik: SonicDE crash handler application
 	provides = kcrash
 	conflicts = kcrash
-	source = sonic-frameworks-crash-handler-6.31.0.1.tar.gz::https://github.com/Sonic-DE/sonic-frameworks-crash-handler/archive/refs/tags/6.31.0.1.tar.gz
-	sha256sums = 823e9d2d353737e7d17f9b64037cdd4661862b46849593a5a91849eb128bf814
+	source = sonic-frameworks-crash-handler-6.33.0.tar.gz::https://github.com/Sonic-DE/sonic-frameworks-crash-handler/archive/refs/tags/6.33.0.tar.gz
+	sha256sums = 115b682dd8cf6b69f6efc64c94c0274778fb993603b35b517024dd610b3fb25d
 
 pkgname = sonic-frameworks-crash-handler
