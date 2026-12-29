@@ -4,8 +4,8 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=sonic-activities
-pkgver=6.8.2
-pkgrel=2
+pkgver=6.8.4
+pkgrel=1
 pkgdesc='Core components for SonicDE Activities'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-activities'
@@ -31,7 +31,7 @@ conflicts=(
 replaces=('kactivities')
 groups=('sonicde')
 source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('1bb76def12ac9330cdd9fefe4673649b05979c424d61384136a7e10ed4711f26')
+sha256sums=('3380ef1e4c48f6765f5dff81b63cbc294b690a1cd06283656c8278ac432b6b90')
 
 build() {
 	cmake -B build -S "$pkgname-$pkgver" \
