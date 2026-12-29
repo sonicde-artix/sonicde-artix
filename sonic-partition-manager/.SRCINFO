@@ -1,7 +1,7 @@
 pkgbase = sonic-partition-manager
 	pkgdesc = A SonicDE utility that allows you to manage disks, partitions, and file systems
-	pkgver = 26.08.3
-	pkgrel = 2
+	pkgver = 26.12.0
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-partition-manager
 	arch = x86_64
 	groups = sonicde-applications
@@ -27,7 +27,7 @@ pkgbase = sonic-partition-manager
 	depends = sonic-polkit
 	provides = partitionmanager
 	conflicts = partitionmanager
-	source = sonic-partition-manager-26.08.3.tar.gz::https://github.com/Sonic-DE/sonic-partition-manager/archive/refs/tags/26.08.3.tar.gz
-	sha256sums = 9ce666f2c05bd897a5daa0bd4d0c20c4b34bdd6610aa667e2fcf57ffafa89428
+	source = sonic-partition-manager-26.12.0.tar.gz::https://github.com/Sonic-DE/sonic-partition-manager/archive/refs/tags/26.12.0.tar.gz
+	sha256sums = be12ac93ce77f22e99eb4b50b4c7be94ef6c54067ff0bea6bcc44716c0553271
 
 pkgname = sonic-partition-manager
