@@ -1,7 +1,7 @@
 pkgbase = sonic-theme-sdk
 	pkgdesc = Applications useful for SonicDE development
-	pkgver = 6.8.2
-	pkgrel = 2
+	pkgver = 6.8.4
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-theme-sdk
 	arch = x86_64
 	groups = sonicde
@@ -36,7 +36,7 @@ pkgbase = sonic-theme-sdk
 	depends = sonic-interface-libraries
 	provides = plasma-sdk
 	conflicts = plasma-sdk
-	source = sonic-theme-sdk-6.8.2.tar.gz::https://github.com/Sonic-DE/sonic-theme-sdk/archive/refs/tags/6.8.2.tar.gz
-	sha256sums = 793d12692b266695f188dfc886aa4c164903f016f649a0d3e00464dfe0aaa2df
+	source = sonic-theme-sdk-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-theme-sdk/archive/refs/tags/6.8.4.tar.gz
+	sha256sums = 9b1200849203de0663fa07baff3bed3ce4180c75da5a35e5f3340b96efad33bc
 
 pkgname = sonic-theme-sdk
