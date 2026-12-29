@@ -1,7 +1,7 @@
 pkgbase = sonic-file-search-ui
 	pkgdesc = A dedicated search application for SonicDE
-	pkgver = 6.8.2
-	pkgrel = 2
+	pkgver = 6.8.4
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-file-search-ui
 	arch = x86_64
 	groups = sonicde
@@ -20,7 +20,7 @@ pkgbase = sonic-file-search-ui
 	depends = sonic-interface-libraries
 	provides = milou
 	conflicts = milou
-	source = sonic-file-search-ui-6.8.2.tar.gz::https://github.com/Sonic-DE/sonic-file-search-ui/archive/refs/tags/6.8.2.tar.gz
-	sha256sums = 87ec80a46136edda336bec29b7132fa6e351a78a63eea8d8fc36a5c7af8fb0e4
+	source = sonic-file-search-ui-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-file-search-ui/archive/refs/tags/6.8.4.tar.gz
+	sha256sums = 9aa7d197ea37a4af05f84a9d40d0b04af6bfe686cf878ec514ef351156cc0738
 
 pkgname = sonic-file-search-ui
