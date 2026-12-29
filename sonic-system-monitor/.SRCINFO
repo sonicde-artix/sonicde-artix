@@ -1,7 +1,7 @@
 pkgbase = sonic-system-monitor
 	pkgdesc = An interface for monitoring system sensors, process information and other system resources
-	pkgver = 6.8.2
-	pkgrel = 2
+	pkgver = 6.8.4
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-system-monitor
 	arch = x86_64
 	groups = sonicde
@@ -33,7 +33,7 @@ pkgbase = sonic-system-monitor
 	provides = plasma-systemmonitor
 	conflicts = plasma-systemmonitor
 	replaces = ksysguard
-	source = sonic-system-monitor-6.8.2.tar.gz::https://github.com/Sonic-DE/sonic-system-monitor/archive/refs/tags/6.8.2.tar.gz
-	sha256sums = 29c31582d46afe5580ababd7de7770588eefe876a5f7b9ec4ad717326b08afad
+	source = sonic-system-monitor-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-system-monitor/archive/refs/tags/6.8.4.tar.gz
+	sha256sums = bb0b64688de3c09de6fd115ed3fb2de314e6c1f4566f50cc668799fb05ae38ee
 
 pkgname = sonic-system-monitor
