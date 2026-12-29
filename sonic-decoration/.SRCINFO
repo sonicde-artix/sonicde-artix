@@ -1,7 +1,7 @@
 pkgbase = sonic-decoration
 	pkgdesc = Plugin based library to create window decorations
-	pkgver = 6.8.2
-	pkgrel = 2
+	pkgver = 6.8.4
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-decoration
 	arch = x86_64
 	groups = sonicde
@@ -13,7 +13,7 @@ pkgbase = sonic-decoration
 	depends = sonic-frameworks-internationalization
 	provides = kdecoration
 	conflicts = kdecoration
-	source = sonic-decoration-6.8.2.tar.gz::https://github.com/Sonic-DE/sonic-decoration/archive/refs/tags/6.8.2.tar.gz
-	sha256sums = 12af0b1814eb2c392c7545dc3082a1b2f5244b02a531ab8f25f0bff548bab031
+	source = sonic-decoration-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-decoration/archive/refs/tags/6.8.4.tar.gz
+	sha256sums = 25de802b92ea5dfab650c7ba0ce3f4bf3d6fd800cba07856b126017b109f78c0
 
 pkgname = sonic-decoration
