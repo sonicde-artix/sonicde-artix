@@ -17,6 +17,7 @@ depends=(
 	'glibc'
 	'libnm'
 	'libstdc++'
+	'mobile-broadband-provider-info'
 	'openssl'
 	'qcoro'
 	'qt6-base'
