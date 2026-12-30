@@ -36,9 +36,9 @@ makedepends=(
 	'sonic-frameworks-cmake-modules'
 )
 optdepends=(
-	'kdeconnect: sharing to smartphone via KDE Connect'
 	'telegram-desktop: sharing via Telegram'
 	'sonic-bluetooth-runtime: sharing via Bluetooth'
+	'sonic-connect: sharing to smartphone via Sonic Connect'
 	'sonic-frameworks-barcode: QR code plugin'
 	'sonic-frameworks-qml-bridge: Nextcloud and YouTube plugins'
 )
