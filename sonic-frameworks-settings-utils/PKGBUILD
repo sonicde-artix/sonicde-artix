@@ -24,6 +24,7 @@ depends=(
 	'sonic-frameworks-gui-addons'
 	'sonic-frameworks-internationalization'
 	'sonic-frameworks-io'
+	'sonic-frameworks-logging'
 	'sonic-frameworks-quick-ui'
 	'sonic-frameworks-settings'
 	'sonic-frameworks-settings-ui'
