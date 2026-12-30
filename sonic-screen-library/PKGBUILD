@@ -16,6 +16,7 @@ depends=(
 	'libstdc++'
 	'libxcb'
 	'qt6-base'
+	'sonic-frameworks-logging'
 )
 makedepends=(
 	'qt6-tools'
