@@ -25,6 +25,7 @@ depends=(
 	'sonic-frameworks-archive'
 	'sonic-frameworks-core-addons'
 	'sonic-frameworks-internationalization'
+	'sonic-frameworks-logging'
 	'sonic-frameworks-settings'
 	'sonic-frameworks-text-codec'
 	'taglib'
