@@ -19,6 +19,7 @@ depends=(
 	'qt6-base'
 	'sonic-frameworks-core-addons'
 	'sonic-frameworks-internationalization'
+	'sonic-frameworks-logging'
 	'sonic-frameworks-settings'
 )
 makedepends=(
