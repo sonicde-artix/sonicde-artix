@@ -12,7 +12,6 @@ url='https://github.com/Sonic-DE/sonic-partition-manager'
 license=('GPL-2.0-or-later')
 depends=(
 	'glibc'
-	'kpmcore'
 	'libstdc++'
 	'qt6-base'
 	'sonic-frameworks-color-scheme'
@@ -26,6 +25,7 @@ depends=(
 	'sonic-frameworks-widgets-addons'
 	'sonic-frameworks-windowsystem'
 	'sonic-frameworks-xml-gui'
+	'sonic-partition-manager-core'
 	'sonic-polkit'
 )
 makedepends=(
