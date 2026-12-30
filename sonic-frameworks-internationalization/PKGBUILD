@@ -19,6 +19,7 @@ depends=(
 	'libstdc++'
 	'qt6-base'
 	'qt6-declarative'
+	'sonic-frameworks-logging'
 )
 makedepends=(
 	'doxygen'
