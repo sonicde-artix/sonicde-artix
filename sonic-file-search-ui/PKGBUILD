@@ -16,16 +16,14 @@ depends=(
 	'qt6-base'
 	'qt6-declarative'
 	'sonic-frameworks-core-addons'
+	'sonic-frameworks-internationalization'
 	'sonic-frameworks-quick-ui'
 	'sonic-frameworks-runner'
 	'sonic-frameworks-settings'
 	'sonic-frameworks-svg'
 	'sonic-interface-libraries'
 )
-makedepends=(
-	'sonic-frameworks-cmake-modules'
-	'sonic-frameworks-doctools'
-)
+makedepends=('sonic-frameworks-cmake-modules')
 provides=('milou')
 conflicts=('milou')
 groups=('sonicde')
