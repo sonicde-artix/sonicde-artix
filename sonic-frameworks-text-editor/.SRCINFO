@@ -26,6 +26,7 @@ pkgbase = sonic-frameworks-text-editor
 	depends = sonic-frameworks-gui-addons
 	depends = sonic-frameworks-internationalization
 	depends = sonic-frameworks-io
+	depends = sonic-frameworks-logging
 	depends = sonic-frameworks-settings
 	depends = sonic-frameworks-settings-ui
 	depends = sonic-frameworks-spell-check

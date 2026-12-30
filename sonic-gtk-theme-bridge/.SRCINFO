@@ -20,6 +20,7 @@ pkgbase = sonic-gtk-theme-bridge
 	depends = sonic-frameworks-core-addons
 	depends = sonic-frameworks-dbus
 	depends = sonic-frameworks-gui-addons
+	depends = sonic-frameworks-logging
 	depends = sonic-frameworks-settings
 	depends = sonic-frameworks-windowsystem
 	depends = xdg-desktop-portal-gtk

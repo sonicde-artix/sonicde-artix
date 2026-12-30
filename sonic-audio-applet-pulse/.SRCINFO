@@ -21,6 +21,7 @@ pkgbase = sonic-audio-applet-pulse
 	depends = sonic-frameworks-dbus
 	depends = sonic-frameworks-internationalization
 	depends = sonic-frameworks-keybind
+	depends = sonic-frameworks-logging
 	depends = sonic-frameworks-qml-bridge
 	depends = sonic-frameworks-quick-ui
 	depends = sonic-frameworks-quick-ui-addons

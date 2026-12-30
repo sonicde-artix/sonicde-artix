@@ -11,6 +11,7 @@ pkgbase = sonic-decoration
 	depends = libstdc++
 	depends = qt6-base
 	depends = sonic-frameworks-internationalization
+	depends = sonic-frameworks-logging
 	provides = kdecoration
 	conflicts = kdecoration
 	source = sonic-decoration-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-decoration/archive/refs/tags/6.8.4.tar.gz

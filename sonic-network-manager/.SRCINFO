@@ -13,6 +13,7 @@ pkgbase = sonic-network-manager
 	depends = glibc
 	depends = libnm
 	depends = libstdc++
+	depends = mobile-broadband-provider-info
 	depends = openssl
 	depends = qcoro
 	depends = qt6-base

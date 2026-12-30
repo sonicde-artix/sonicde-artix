@@ -14,6 +14,7 @@ pkgbase = sonic-frameworks-holidays
 	depends = glibc
 	depends = libstdc++
 	depends = qt6-base
+	depends = sonic-frameworks-logging
 	optdepends = qt6-declarative: QML bindings
 	provides = kholidays
 	conflicts = kholidays

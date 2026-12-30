@@ -24,6 +24,7 @@ pkgbase = sonic-frameworks-file-metadata
 	depends = sonic-frameworks-archive
 	depends = sonic-frameworks-core-addons
 	depends = sonic-frameworks-internationalization
+	depends = sonic-frameworks-logging
 	depends = sonic-frameworks-settings
 	depends = sonic-frameworks-text-codec
 	depends = taglib

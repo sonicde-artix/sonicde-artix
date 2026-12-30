@@ -16,6 +16,7 @@ pkgbase = sonic-frameworks-internationalization
 	depends = libstdc++
 	depends = qt6-base
 	depends = qt6-declarative
+	depends = sonic-frameworks-logging
 	optdepends = python: to compile .ts files
 	provides = ki18n
 	conflicts = ki18n

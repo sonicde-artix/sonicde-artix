@@ -13,6 +13,7 @@ pkgbase = sonic-frameworks-data-views
 	depends = glibc
 	depends = libstdc++
 	depends = qt6-base
+	depends = sonic-frameworks-logging
 	provides = kitemviews
 	conflicts = kitemviews
 	source = sonic-frameworks-data-views-6.33.0.tar.gz::https://github.com/Sonic-DE/sonic-frameworks-data-views/archive/refs/tags/6.33.0.tar.gz

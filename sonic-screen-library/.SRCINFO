@@ -13,6 +13,7 @@ pkgbase = sonic-screen-library
 	depends = libstdc++
 	depends = libxcb
 	depends = qt6-base
+	depends = sonic-frameworks-logging
 	provides = libkscreen
 	conflicts = libkscreen
 	source = sonic-screen-library-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-screen-library/archive/refs/tags/6.8.4.tar.gz

@@ -20,6 +20,7 @@ pkgbase = sonic-frameworks-image-formats
 	depends = libgcc
 	depends = libstdc++
 	depends = qt6-base
+	depends = sonic-frameworks-logging
 	optdepends = imath: EXR format support
 	optdepends = jxrlib: JXR format support
 	optdepends = libavif: AVIF format support

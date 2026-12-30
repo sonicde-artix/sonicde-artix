@@ -1,6 +1,6 @@
 pkgbase = sonic-pyside
 	pkgver = 6.11.2.2
-	pkgrel = 2
+	pkgrel = 3
 	url = https://github.com/Sonic-DE/sonic-pyside
 	arch = x86_64
 	groups = sonicde
@@ -48,6 +48,7 @@ pkgname = sonic-pyside6
 	depends = libgcc
 	depends = libstdc++
 	depends = python
+	depends = python-numpy
 	depends = qt6-base
 	depends = qt6-declarative
 	depends = sonic-shiboken6

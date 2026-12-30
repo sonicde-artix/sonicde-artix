@@ -23,6 +23,7 @@ pkgbase = sonic-frameworks-xml-gui
 	depends = sonic-frameworks-icon-themes
 	depends = sonic-frameworks-internationalization
 	depends = sonic-frameworks-keybind
+	depends = sonic-frameworks-logging
 	depends = sonic-frameworks-settings
 	depends = sonic-frameworks-settings-ui
 	depends = sonic-frameworks-widgets-addons
