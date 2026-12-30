@@ -28,6 +28,8 @@ depends=(
 	'sonic-frameworks-crash-handler'
 	'sonic-frameworks-dbus'
 	'sonic-frameworks-internationalization'
+	'sonic-frameworks-ipc'
+	'sonic-frameworks-logging'
 	'sonic-frameworks-notifications'
 	'sonic-frameworks-settings'
 	'sonic-frameworks-widgets-addons'
@@ -40,7 +42,7 @@ makedepends=(
 	'sonic-frameworks-cmake-modules'
 	'sonic-frameworks-doctools'
 )
-optdepends=('kwalletmanager: Configuration GUI')
+optdepends=('sonic-keyring-manager: Configuration GUI')
 provides=(
 	'kwallet'
 	'org.freedesktop.secrets'
