@@ -20,6 +20,7 @@ depends=(
 	'libxcb'
 	'libxfixes'
 	'qt6-base'
+	'sonic-frameworks-logging'
 	'xcb-util-keysyms'
 )
 makedepends=(
@@ -27,6 +28,7 @@ makedepends=(
 	'qt6-declarative'
 	'qt6-tools'
 	'sonic-frameworks-cmake-modules'
+	'xcb-util-wm'
 )
 optdepends=('qt6-declarative: QML bindings')
 provides=('kwindowsystem')
