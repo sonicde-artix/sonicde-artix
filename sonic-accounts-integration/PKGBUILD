@@ -20,6 +20,7 @@ depends=(
 	'sonic-frameworks-internationalization'
 	'sonic-frameworks-io'
 	'sonic-frameworks-keyring'
+	'sonic-frameworks-logging'
 	'sonic-frameworks-quick-ui'
 	'sonic-frameworks-settings'
 	'sonic-frameworks-settings-utils'
@@ -29,6 +30,7 @@ depends=(
 optdepends=('qt6-declarative: QML plugin')
 makedepends=(
 	'qcoro'
+	'qt6-declarative'
 	'sonic-frameworks-cmake-modules'
 	'sonic-frameworks-doctools'
 )
