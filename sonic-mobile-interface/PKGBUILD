@@ -83,7 +83,8 @@ source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
 sha256sums=('ae984cadbc03cb38823843564e92039d481fc84f8d94ee4050fb7234e4d921ba')
 
 build() {
-	cmake -B build -S "$pkgname-$pkgver"
+	cmake -B build -S "$pkgname-$pkgver" \
+		-DBUILD_TESTING=OFF
 	cmake --build build
 }
 
