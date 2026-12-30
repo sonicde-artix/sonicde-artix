@@ -1,7 +1,7 @@
 pkgbase = sonic-login-manager
 	pkgdesc = Sonic Login Manager
-	pkgver = 6.8.2
-	pkgrel = 2
+	pkgver = 6.8.4
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-login-manager
 	arch = x86_64
 	groups = sonicde
@@ -40,7 +40,7 @@ pkgbase = sonic-login-manager
 	optdepends = openrc-settingsd: locale1 service for keyboard defaults on OpenRC
 	provides = plasma-login-manager
 	conflicts = plasma-login-manager
-	source = sonic-login-manager-6.8.2.tar.gz::https://github.com/Sonic-DE/sonic-login-manager/archive/refs/tags/6.8.2.tar.gz
-	sha256sums = ed2d6a14dcc247adb6f997787f3ed08d53261ef7cd84858f468d364aff6f86f7
+	source = sonic-login-manager-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-login-manager/archive/refs/tags/6.8.4.tar.gz
+	sha256sums = 5402bdf4eeb097e2951c9039e0e8054dcd97882abdf429d48320fe9df9442815
 
 pkgname = sonic-login-manager
