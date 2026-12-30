@@ -34,6 +34,7 @@ depends=(
 	'sonic-frameworks-icon-themes'
 	'sonic-frameworks-internationalization'
 	'sonic-frameworks-keyring'
+	'sonic-frameworks-logging'
 	'sonic-frameworks-progress-ui'
 	'sonic-frameworks-settings'
 	'sonic-frameworks-widgets-addons'
