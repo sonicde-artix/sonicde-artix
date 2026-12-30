@@ -55,7 +55,7 @@ makedepends=(
 	'sonic-frameworks-cmake-modules'
 	'sonic-frameworks-doctools'
 )
-optdepends=('keditbookmarks: to manage bookmarks')
+optdepends=('sonic-frameworks-bookmarks-edit: to manage bookmarks')
 provides=('konsole')
 conflicts=('konsole')
 groups=(
