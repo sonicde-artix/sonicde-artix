@@ -11,8 +11,11 @@ license=('LGPL-2.0-or-later')
 depends=(
 	'glibc'
 	'libei'
+	'libpipewire'
 	'libstdc++'
+	'libxcb'
 	'libxkbcommon'
+	'libxkbcommon-x11'
 	'qt6-base'
 	'qt6-declarative'
 	'sonic-frameworks-app-info'
