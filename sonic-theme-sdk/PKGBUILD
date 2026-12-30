@@ -11,7 +11,6 @@ license=('LGPL-2.0-or-later')
 depends=(
 	'glibc'
 	'libstdc++'
-	'qt6-5compat'
 	'qt6-base'
 	'qt6-declarative'
 	'sh'
@@ -37,6 +36,7 @@ depends=(
 	'sonic-interface-libraries'
 )
 makedepends=(
+	'qt6-svg'
 	'sonic-frameworks-cmake-modules'
 	'sonic-frameworks-doctools'
 )
