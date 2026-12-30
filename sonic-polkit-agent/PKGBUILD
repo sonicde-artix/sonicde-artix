@@ -19,6 +19,8 @@ depends=(
 	'sonic-frameworks-crash-handler'
 	'sonic-frameworks-dbus'
 	'sonic-frameworks-internationalization'
+	'sonic-frameworks-ipc'
+	'sonic-frameworks-logging'
 	'sonic-frameworks-notifications'
 	'sonic-frameworks-quick-ui'
 	'sonic-frameworks-windowsystem'
