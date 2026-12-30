@@ -20,6 +20,8 @@ depends=(
 	'sonic-frameworks-core-addons'
 	'sonic-frameworks-data-models'
 	'sonic-frameworks-internationalization'
+	'sonic-frameworks-ipc'
+	'sonic-frameworks-logging'
 	'sonic-frameworks-settings'
 	'sonic-frameworks-windowsystem'
 )
