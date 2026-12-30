@@ -6,8 +6,8 @@
 : "${USE_SYSTEMD:=1}"
 
 pkgname=sonic-workspace-addons
-pkgver=6.8.2
-pkgrel=2
+pkgver=6.8.4
+pkgrel=1
 pkgdesc='All kind of addons to improve your SonicDE experience'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-workspace-addons'
@@ -70,7 +70,7 @@ provides=('kdeplasma-addons')
 conflicts=('kdeplasma-addons')
 groups=('sonicde')
 source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('ca1e7690b6939c83845d6fe3adcf6123c2700467da805387a49d162811ee4c6c')
+sha256sums=('60f999a3e7f91b8542a97017b0c9edda70881cadfbcb0ee03d56db6f16be9886')
 
 build() {
 	cmake -B build -S "$pkgname-$pkgver" \

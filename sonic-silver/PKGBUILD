@@ -4,8 +4,8 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=sonic-silver
-pkgver=6.8.2
-pkgrel=2
+pkgver=6.8.4
+pkgrel=1
 pkgdesc='Artwork, styles and assets for the Silver visual style for SonicDE'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-silver'
@@ -42,7 +42,7 @@ conflicts=(
 )
 groups=('sonicde')
 source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('70e0575ab8d0336befa5ba4b427e3b78c7b262f1e6b203121dfb8b6f1d02d4e3')
+sha256sums=('198b243230dd5538211392e1930dba11a2c282783a32ffbfd86a85c83a843498')
 
 build() {
 	cmake -B build -S "$pkgname-$pkgver" \

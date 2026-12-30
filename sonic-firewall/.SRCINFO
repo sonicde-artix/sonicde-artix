@@ -1,7 +1,7 @@
 pkgbase = sonic-firewall
 	pkgdesc = Control Panel for your system firewall
-	pkgver = 6.8.2
-	pkgrel = 2
+	pkgver = 6.8.4
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-firewall
 	arch = x86_64
 	groups = sonicde
@@ -28,7 +28,7 @@ pkgbase = sonic-firewall
 	optdepends = ufw: ufw backend
 	provides = plasma-firewall
 	conflicts = plasma-firewall
-	source = sonic-firewall-6.8.2.tar.gz::https://github.com/Sonic-DE/sonic-firewall/archive/refs/tags/6.8.2.tar.gz
-	sha256sums = 455b1b5973a24d434580e2eade99b38e5b3a92d6d2aae67e3b05b02ac7dafd0d
+	source = sonic-firewall-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-firewall/archive/refs/tags/6.8.4.tar.gz
+	sha256sums = 9c815c2d305a149fa8e5fbe175988e8da4e5c43cc308b26cc648340192ceaaef
 
 pkgname = sonic-firewall

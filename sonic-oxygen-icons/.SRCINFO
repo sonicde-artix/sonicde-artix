@@ -1,7 +1,7 @@
 pkgbase = sonic-oxygen-icons
 	pkgdesc = SonicDE Oxygen Icon Theme
-	pkgver = 6.31.0.1
-	pkgrel = 2
+	pkgver = 6.33.0
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-oxygen-icons
 	arch = any
 	groups = sonicde-frameworks
@@ -11,8 +11,8 @@ pkgbase = sonic-oxygen-icons
 	provides = oxygen-icons
 	conflicts = oxygen-icons
 	options = !debug
-	source = sonic-oxygen-icons-6.31.0.1.tar.gz::https://github.com/Sonic-DE/sonic-oxygen-icons/archive/refs/tags/6.31.0.1.tar.gz
-	sha256sums = b841145ddcfe84886577868b9d6445f0f1a0d7dccda8b2bd6fcd6be46164e9c6
+	source = sonic-oxygen-icons-6.33.0.tar.gz::https://github.com/Sonic-DE/sonic-oxygen-icons/archive/refs/tags/6.33.0.tar.gz
+	sha256sums = 9ecb32dc62f3422a64220f2163014003f88e60bc5217eccac3aad2c40e5b83df
 
 pkgname = sonic-oxygen-icons
 

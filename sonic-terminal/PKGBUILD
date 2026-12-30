@@ -4,8 +4,8 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=sonic-terminal
-pkgver=26.08.3.2
-pkgrel=2
+pkgver=26.12.0
+pkgrel=1
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-terminal'
 pkgdesc='SonicDE terminal emulator'
@@ -55,7 +55,7 @@ makedepends=(
 	'sonic-frameworks-cmake-modules'
 	'sonic-frameworks-doctools'
 )
-optdepends=('keditbookmarks: to manage bookmarks')
+optdepends=('sonic-frameworks-bookmarks-edit: to manage bookmarks')
 provides=('konsole')
 conflicts=('konsole')
 groups=(
@@ -63,7 +63,7 @@ groups=(
 	'sonicde-utilities'
 )
 source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('36ea2418e728869127b426f5148d43dc1643268f6e809820f24f5d24dbb5d3d2')
+sha256sums=('703fd5ab5e1ce33d2c11d2f6e8b14ef5964d8b5e04c36de117d211dfe53eed99')
 
 build() {
 	cmake -B build -S "$pkgname-$pkgver" \

@@ -1,7 +1,7 @@
 pkgbase = sonic-frameworks-init-info
 	pkgdesc = Runtime detection of the init system and seat manager for SonicDE
-	pkgver = 6.31.0
-	pkgrel = 2
+	pkgver = 6.33.0
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-frameworks-init-info
 	arch = x86_64
 	groups = sonicde-frameworks
@@ -11,7 +11,7 @@ pkgbase = sonic-frameworks-init-info
 	depends = libstdc++
 	depends = qt6-base
 	depends = sonic-frameworks-logging
-	source = sonic-frameworks-init-info-6.31.0.tar.gz::https://github.com/Sonic-DE/sonic-frameworks-init-info/archive/refs/tags/6.31.0.tar.gz
-	sha256sums = e901ddb2512d29a6cf41a602fb5704e1567b57b73971311c6812ff4396158513
+	source = sonic-frameworks-init-info-6.33.0.tar.gz::https://github.com/Sonic-DE/sonic-frameworks-init-info/archive/refs/tags/6.33.0.tar.gz
+	sha256sums = 812ab8d7ba6a376bcc6447b82c97592d7b2351f2c22b9d5eb702dbb96c007c52
 
 pkgname = sonic-frameworks-init-info

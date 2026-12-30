@@ -5,14 +5,13 @@
 # Contributor: Pierre Schmitz <pierre@archlinux.de>
 
 pkgname=sonic-ecco
-pkgver=26.08.3
-pkgrel=2
+pkgver=26.12.0
+pkgrel=1
 pkgdesc='SonicDE File Manager'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-ecco'
 license=('LGPL-2.0-or-later')
 depends=(
-	'baloo-widgets'
 	'glibc'
 	'libstdc++'
 	'qt6-base'
@@ -28,12 +27,12 @@ depends=(
 	'sonic-frameworks-dbus'
 	'sonic-frameworks-device-integration'
 	'sonic-frameworks-file-metadata'
-	'sonic-frameworks-file-search'
 	'sonic-frameworks-gui-addons'
 	'sonic-frameworks-icon-themes'
 	'sonic-frameworks-internationalization'
 	'sonic-frameworks-io'
 	'sonic-frameworks-io-extras'
+	'sonic-frameworks-logging'
 	'sonic-frameworks-notifications'
 	'sonic-frameworks-progress-ui'
 	'sonic-frameworks-settings'
@@ -71,7 +70,7 @@ groups=(
 	'sonicde-system'
 )
 source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('55c5a36e0e9d545b639f46f1e0e4772a8ddc785699f1458cc9a8063fec8dd767')
+sha256sums=('fb7c0b872e89f260a55c4a9e1f51222b1afc87c7849077d673f15ed9f942164f')
 
 build() {
 	cmake -B build -S "$pkgname-$pkgver" \

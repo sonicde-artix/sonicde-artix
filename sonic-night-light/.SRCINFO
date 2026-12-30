@@ -1,7 +1,7 @@
 pkgbase = sonic-night-light
 	pkgdesc = Helpers for scheduling the dark-light cycle
-	pkgver = 6.8.2
-	pkgrel = 2
+	pkgver = 6.8.4
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-night-light
 	arch = x86_64
 	groups = sonicde
@@ -19,7 +19,7 @@ pkgbase = sonic-night-light
 	depends = sonic-frameworks-settings
 	provides = knighttime
 	conflicts = knighttime
-	source = sonic-night-light-6.8.2.tar.gz::https://github.com/Sonic-DE/sonic-night-light/archive/refs/tags/6.8.2.tar.gz
-	sha256sums = 74681886c4717e3516c2511393903a0c7689129e76c77ae5d674515296b0b065
+	source = sonic-night-light-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-night-light/archive/refs/tags/6.8.4.tar.gz
+	sha256sums = 6a879870f6236bf488bc555dde82419b24c8f0a4f937c6d7bd8f9fc6bfbc86e1
 
 pkgname = sonic-night-light

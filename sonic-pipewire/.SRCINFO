@@ -1,7 +1,7 @@
 pkgbase = sonic-pipewire
 	pkgdesc = Components relating to pipewire use in SonicDE
-	pkgver = 6.8.2
-	pkgrel = 2
+	pkgver = 6.8.4
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-pipewire
 	arch = x86_64
 	groups = sonicde
@@ -22,7 +22,7 @@ pkgbase = sonic-pipewire
 	depends = sonic-frameworks-internationalization
 	provides = kpipewire
 	conflicts = kpipewire
-	source = sonic-pipewire-6.8.2.tar.gz::https://github.com/Sonic-DE/sonic-pipewire/archive/refs/tags/6.8.2.tar.gz
-	sha256sums = 11b5bed85137e12106482581ef15bcf47a38c685a429faa81451d09d07631466
+	source = sonic-pipewire-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-pipewire/archive/refs/tags/6.8.4.tar.gz
+	sha256sums = 094fc4f3151965f353274facaa24348ba62feed50e6359cf1641741c3ff02650
 
 pkgname = sonic-pipewire

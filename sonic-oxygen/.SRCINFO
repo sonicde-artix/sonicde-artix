@@ -1,7 +1,7 @@
 pkgbase = sonic-oxygen
 	pkgdesc = SonicDE Oxygen style
-	pkgver = 6.8.2
-	pkgrel = 2
+	pkgver = 6.8.4
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-oxygen
 	arch = x86_64
 	groups = sonicde
@@ -28,8 +28,8 @@ pkgbase = sonic-oxygen
 	depends = sonic-oxygen-icons
 	provides = oxygen
 	conflicts = oxygen
-	source = sonic-oxygen-6.8.2.tar.gz::https://github.com/Sonic-DE/sonic-oxygen/archive/refs/tags/6.8.2.tar.gz
-	sha256sums = 2abadda80d40d839fc8669c5565cca0851eaa024b83d7d243bdf8410c2400edf
+	source = sonic-oxygen-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-oxygen/archive/refs/tags/6.8.4.tar.gz
+	sha256sums = 8fc898b8304448d4b13f0109a022dee4bc4de39acf1ac7eeb85efb67e2f40792
 
 pkgname = sonic-oxygen
 	depends = glibc

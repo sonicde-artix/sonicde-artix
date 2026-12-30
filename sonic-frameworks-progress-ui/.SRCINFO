@@ -1,7 +1,7 @@
 pkgbase = sonic-frameworks-progress-ui
 	pkgdesc = Widgets for tracking KJob instances
-	pkgver = 6.31.0.1
-	pkgrel = 2
+	pkgver = 6.33.0
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-frameworks-progress-ui
 	arch = x86_64
 	groups = sonicde-frameworks
@@ -23,7 +23,7 @@ pkgbase = sonic-frameworks-progress-ui
 	optdepends = sonic-pyside6: Python bindings
 	provides = kjobwidgets
 	conflicts = kjobwidgets
-	source = sonic-frameworks-progress-ui-6.31.0.1.tar.gz::https://github.com/Sonic-DE/sonic-frameworks-progress-ui/archive/refs/tags/6.31.0.1.tar.gz
-	sha256sums = a1c5b99b963acbbcda4321e3b0f12eaa7cc1758f9c538435a2f644f713f43352
+	source = sonic-frameworks-progress-ui-6.33.0.tar.gz::https://github.com/Sonic-DE/sonic-frameworks-progress-ui/archive/refs/tags/6.33.0.tar.gz
+	sha256sums = feeb5b1d0c637e0e34bd6311f1ec99cdf561f42ac01d54e9605f2b7bf5a0d662
 
 pkgname = sonic-frameworks-progress-ui

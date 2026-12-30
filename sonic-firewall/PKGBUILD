@@ -2,8 +2,8 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=sonic-firewall
-pkgver=6.8.2
-pkgrel=2
+pkgver=6.8.4
+pkgrel=1
 pkgdesc='Control Panel for your system firewall'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-firewall'
@@ -40,7 +40,7 @@ provides=('plasma-firewall')
 conflicts=('plasma-firewall')
 groups=('sonicde')
 source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('455b1b5973a24d434580e2eade99b38e5b3a92d6d2aae67e3b05b02ac7dafd0d')
+sha256sums=('9c815c2d305a149fa8e5fbe175988e8da4e5c43cc308b26cc648340192ceaaef')
 
 build() {
 	cmake -B build -S "$pkgname-$pkgver" \

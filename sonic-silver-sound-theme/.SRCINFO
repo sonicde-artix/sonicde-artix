@@ -1,7 +1,7 @@
 pkgbase = sonic-silver-sound-theme
 	pkgdesc = Ocean Sound Theme for SonicDE
-	pkgver = 6.8.2
-	pkgrel = 2
+	pkgver = 6.8.4
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-silver-sound-theme
 	arch = any
 	groups = sonicde
@@ -11,7 +11,7 @@ pkgbase = sonic-silver-sound-theme
 	provides = ocean-sound-theme
 	conflicts = ocean-sound-theme
 	options = !debug
-	source = sonic-silver-sound-theme-6.8.2.tar.gz::https://github.com/Sonic-DE/sonic-silver-sound-theme/archive/refs/tags/6.8.2.tar.gz
-	sha256sums = b1288d35512fc94a553e7e0e5b585aebca5f92dee15d55299c41e2283923e0e2
+	source = sonic-silver-sound-theme-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-silver-sound-theme/archive/refs/tags/6.8.4.tar.gz
+	sha256sums = 0fa62f054b339b8b8cc199fb6fe106a143dd9088ee508aa8fe1435cb234def2a
 
 pkgname = sonic-silver-sound-theme

@@ -1,8 +1,8 @@
 # Maintainer: callmetango
 
 pkgname=sonic-frameworks-init-info
-pkgver=6.31.0
-pkgrel=2
+pkgver=6.33.0
+pkgrel=1
 pkgdesc='Runtime detection of the init system and seat manager for SonicDE'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-init-info'
@@ -16,7 +16,7 @@ depends=(
 makedepends=('sonic-frameworks-cmake-modules')
 groups=('sonicde-frameworks')
 source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('e901ddb2512d29a6cf41a602fb5704e1567b57b73971311c6812ff4396158513')
+sha256sums=('812ab8d7ba6a376bcc6447b82c97592d7b2351f2c22b9d5eb702dbb96c007c52')
 
 build() {
 	cmake -B build -S "$pkgname-$pkgver" \

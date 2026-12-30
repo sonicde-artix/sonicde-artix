@@ -1,4 +1,0 @@
-[sonic-frameworks-file-search]
-source = "github"
-github = "Sonic-DE/sonic-frameworks-file-search"
-use_max_tag = true

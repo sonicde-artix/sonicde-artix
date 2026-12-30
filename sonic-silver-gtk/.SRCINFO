@@ -1,7 +1,7 @@
 pkgbase = sonic-silver-gtk
 	pkgdesc = Silver widget theme for GTK 2 and 3
-	pkgver = 6.8.2
-	pkgrel = 2
+	pkgver = 6.8.4
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-silver-gtk
 	arch = any
 	groups = sonicde
@@ -13,7 +13,7 @@ pkgbase = sonic-silver-gtk
 	provides = breeze-gtk
 	conflicts = breeze-gtk
 	options = !debug
-	source = sonic-silver-gtk-6.8.2.tar.gz::https://github.com/Sonic-DE/sonic-silver-gtk/archive/refs/tags/6.8.2.tar.gz
-	sha256sums = 77a45a2f40b4511694f0fb8a15bd202d4002a5c08677d0593244c0617566cedc
+	source = sonic-silver-gtk-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-silver-gtk/archive/refs/tags/6.8.4.tar.gz
+	sha256sums = 12c5ff93fc9a470f3dd8a696283dbf485dd93e93df413f3ad7efc6de7916e5ce
 
 pkgname = sonic-silver-gtk

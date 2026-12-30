@@ -4,8 +4,8 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=sonic-frameworks-bookmarks
-pkgver=6.31.0.1
-pkgrel=2
+pkgver=6.33.0
+pkgrel=1
 pkgdesc='Support for bookmarks and the XBEL format'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-frameworks-bookmarks'
@@ -30,7 +30,7 @@ provides=('kbookmarks')
 conflicts=('kbookmarks')
 groups=('sonicde-frameworks')
 source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('d690f3faf6993bb8381b6305bb012bb1b4c0d39e42fad592c853b74ba9fb9f07')
+sha256sums=('5efa4caffee90287fffb1d599b65164e4ff5184f0239015573818426508899d3')
 
 build() {
 	cmake -B build -S "$pkgname-$pkgver" \

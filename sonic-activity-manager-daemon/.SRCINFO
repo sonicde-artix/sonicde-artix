@@ -1,7 +1,7 @@
 pkgbase = sonic-activity-manager-daemon
 	pkgdesc = System service to manage user activities and track the usage patterns
-	pkgver = 6.8.2
-	pkgrel = 2
+	pkgver = 6.8.4
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-activity-manager-daemon
 	arch = x86_64
 	groups = sonicde
@@ -21,7 +21,7 @@ pkgbase = sonic-activity-manager-daemon
 	depends = sonic-frameworks-xml-gui
 	provides = kactivitymanagerd
 	conflicts = kactivitymanagerd
-	source = sonic-activity-manager-daemon-6.8.2.tar.gz::https://github.com/Sonic-DE/sonic-activity-manager-daemon/archive/refs/tags/6.8.2.tar.gz
-	sha256sums = 8925b894227ba9426eeed4ae6cd75ad65371446d3172bcde48b6a11b6723e8c9
+	source = sonic-activity-manager-daemon-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-activity-manager-daemon/archive/refs/tags/6.8.4.tar.gz
+	sha256sums = 8070134a6a81cbb4c79cb6962e98015067a22056f73a0177736a4b9763a4305e
 
 pkgname = sonic-activity-manager-daemon

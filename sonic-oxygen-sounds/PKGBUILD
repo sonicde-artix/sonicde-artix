@@ -5,8 +5,8 @@
 
 pkgname=sonic-oxygen-sounds
 pkgdesc='The Oxygen Sound Theme'
-pkgver=6.8.2
-pkgrel=2
+pkgver=6.8.4
+pkgrel=1
 arch=('any')
 url='https://github.com/Sonic-DE/sonic-oxygen-sounds'
 license=('LGPL-2.0-or-later')
@@ -20,7 +20,7 @@ conflicts=('oxygen-sounds')
 options=('!debug')
 groups=('sonicde')
 source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('d4ef36a0448b09ad5df91c815b05b7fb8f8f54ce2fc18b4952296929a9438e70')
+sha256sums=('d14949079ca209b4b18093f0ccbf15d5058b9ea070d6c183606c238cea717cfd')
 
 build() {
 	cmake -B build -S "$pkgname-$pkgver"

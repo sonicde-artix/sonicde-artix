@@ -9,8 +9,8 @@ pkgname=(
 	'sonic-oxygen-icons'
 	'sonic-oxygen-icons-svg'
 )
-pkgver=6.31.0.1
-pkgrel=2
+pkgver=6.33.0
+pkgrel=1
 pkgdesc='SonicDE Oxygen Icon Theme'
 arch=('any')
 url='https://github.com/Sonic-DE/sonic-oxygen-icons'
@@ -24,7 +24,7 @@ conflicts=('oxygen-icons')
 options=('!debug')
 groups=('sonicde-frameworks')
 source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('b841145ddcfe84886577868b9d6445f0f1a0d7dccda8b2bd6fcd6be46164e9c6')
+sha256sums=('9ecb32dc62f3422a64220f2163014003f88e60bc5217eccac3aad2c40e5b83df')
 
 build() {
 	cmake -B build -S "$pkgname-$pkgver"
