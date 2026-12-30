@@ -70,8 +70,10 @@ depends=(
 	'sonic-frameworks-io'
 	'sonic-frameworks-io-extras'
 	'sonic-frameworks-io-fuse'
+	'sonic-frameworks-ipc'
 	'sonic-frameworks-keybind'
 	'sonic-frameworks-keyring'
+	'sonic-frameworks-logging'
 	'sonic-frameworks-notifications'
 	'sonic-frameworks-package'
 	'sonic-frameworks-progress-ui'
@@ -96,6 +98,7 @@ depends=(
 	'sonic-keyboard'
 	'sonic-night-light'
 	'sonic-pipewire'
+	'sonic-screen-library'
 	'sonic-screenlocker'
 	'sonic-silver-sound-theme'
 	'sonic-system-monitor-library'
@@ -115,8 +118,8 @@ makedepends=(
 	'qcoro'
 	'sonic-frameworks-cmake-modules'
 	'sonic-frameworks-doctools'
-	'sonic-frameworks-file-search'
 	'sonic-frameworks-networkmanager'
+	'sonic-polkit-agent'
 )
 ((USE_SYSTEMD)) && makedepends+=('systemd')
 optdepends=(
@@ -124,7 +127,7 @@ optdepends=(
 	'discover: manage applications installation from the launcher'
 	'kdepim-addons: displaying PIM events in the calendar'
 	'plasma5-integration: use Plasma settings in Qt5 applications'
-	'sonic-frameworks-file-search: file search runner'
+	'plocate: indexed filename searches in the launcher'
 	'sonic-frameworks-networkmanager: IP based geolocation'
 	'sonic-workspace-wallpapers: additional wallpapers'
 	'xdg-desktop-portal-gtk: sync font settings to Flatpak apps'
