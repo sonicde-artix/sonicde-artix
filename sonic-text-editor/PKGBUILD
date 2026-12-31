@@ -4,7 +4,7 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=sonic-text-editor
-pkgver=26.12.0
+pkgver=26.12.0.1
 pkgrel=1
 pkgdesc='SonicDE text editors (Kate and KWrite) with plugins'
 arch=('x86_64')
@@ -17,13 +17,13 @@ license=(
 	'LGPL-2.0-only'
 	'LGPL-2.0-or-later'
 	'LicenseRef-Public-Domain'
-	'LicenseRef-SingleApplication'
 	'MIT'
 )
 depends=(
 	'bash'
 	'glibc'
 	'gpgmepp'
+	'kdsingleapplication'
 	'libstdc++'
 	'qt6-base'
 	'qt6-declarative'
@@ -82,8 +82,8 @@ source=(
 	'NOTICES.txt'
 )
 sha256sums=(
-	'c15e8078f017e99c48be93af6444926c0d2f96e4e47a17114e5fd7501db8d20f'
-	'59ecbe232bf606ea0ddfd8e1a71418788d2363a5387f088059d0975e0f12eb3d'
+	'3ed6f2d53d61a1e7ff5fe2674c6925d66b7708592120f21f123379a6f07fdb34'
+	'6e2fbe3cbf3611a837d0bf5273375374ba5b08858e81be2f3d59fb3386923dba'
 )
 
 build() {
