@@ -2,7 +2,7 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=sonic-screenies
-pkgver=6.8.4
+pkgver=6.8.4.1
 pkgrel=1
 pkgdesc='SonicDE screenshot capture utility'
 arch=('x86_64')
@@ -46,7 +46,6 @@ depends=(
 	'xcb-util-image'
 )
 makedepends=(
-	'opencv' # unused upstream, but still in CMakeLists
 	'sonic-frameworks-cmake-modules'
 	'sonic-frameworks-doctools'
 )
@@ -54,7 +53,7 @@ provides=('spectacle')
 conflicts=('spectacle')
 groups=('sonicde')
 source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('cf89b0bb5c099d54d1cd58d451ea2316d6e8ac05a5eb423ec2035ca7dc8ae186')
+sha256sums=('88f3ebf538138a30de556ca546b71020bb5b832d32b12b1bc1e176e37bf76b08')
 
 build() {
 	cmake -B build -S "$pkgname-$pkgver" \

@@ -1,12 +1,11 @@
 pkgbase = sonic-screenies
 	pkgdesc = SonicDE screenshot capture utility
-	pkgver = 6.8.4
+	pkgver = 6.8.4.1
 	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-screenies
 	arch = x86_64
 	groups = sonicde
 	license = GPL-2.0-or-later
-	makedepends = opencv
 	makedepends = sonic-frameworks-cmake-modules
 	makedepends = sonic-frameworks-doctools
 	depends = ffmpeg
@@ -46,7 +45,7 @@ pkgbase = sonic-screenies
 	depends = xcb-util-image
 	provides = spectacle
 	conflicts = spectacle
-	source = sonic-screenies-6.8.4.tar.gz::https://github.com/Sonic-DE/sonic-screenies/archive/refs/tags/6.8.4.tar.gz
-	sha256sums = cf89b0bb5c099d54d1cd58d451ea2316d6e8ac05a5eb423ec2035ca7dc8ae186
+	source = sonic-screenies-6.8.4.1.tar.gz::https://github.com/Sonic-DE/sonic-screenies/archive/refs/tags/6.8.4.1.tar.gz
+	sha256sums = 88f3ebf538138a30de556ca546b71020bb5b832d32b12b1bc1e176e37bf76b08
 
 pkgname = sonic-screenies
