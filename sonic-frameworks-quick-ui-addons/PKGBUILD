@@ -2,8 +2,8 @@
 # Contributor: Antonio Rojas <arojas@archlinux.org>
 
 pkgname=sonic-frameworks-quick-ui-addons
-pkgver=1.13.1
-pkgrel=4
+pkgver=1.16.1
+pkgrel=1
 pkgdesc='Add-ons for the Sonic Quick UI framework'
 url='https://github.com/Sonic-DE/sonic-frameworks-quick-ui-addons'
 arch=('x86_64')
@@ -35,7 +35,7 @@ provides=('kirigami-addons')
 conflicts=('kirigami-addons')
 groups=('sonicde-frameworks')
 source=("$pkgname-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('6a0950b7d3fe75760883577d913aa96d78848676a741cc3fd34f8088228d3f1a')
+sha256sums=('f114107002681e6fa92963d0402815f2a6762a6002e657a21d0fa1c1b1c296eb')
 
 build() {
 	cmake -B build -S "$pkgname-$pkgver" \

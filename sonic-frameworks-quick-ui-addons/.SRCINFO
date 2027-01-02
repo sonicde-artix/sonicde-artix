@@ -1,7 +1,7 @@
 pkgbase = sonic-frameworks-quick-ui-addons
 	pkgdesc = Add-ons for the Sonic Quick UI framework
-	pkgver = 1.13.1
-	pkgrel = 4
+	pkgver = 1.16.1
+	pkgrel = 1
 	url = https://github.com/Sonic-DE/sonic-frameworks-quick-ui-addons
 	arch = x86_64
 	groups = sonicde-frameworks
@@ -27,7 +27,7 @@ pkgbase = sonic-frameworks-quick-ui-addons
 	depends = sonic-frameworks-svg
 	provides = kirigami-addons
 	conflicts = kirigami-addons
-	source = sonic-frameworks-quick-ui-addons-1.13.1.tar.gz::https://github.com/Sonic-DE/sonic-frameworks-quick-ui-addons/archive/refs/tags/1.13.1.tar.gz
-	sha256sums = 6a0950b7d3fe75760883577d913aa96d78848676a741cc3fd34f8088228d3f1a
+	source = sonic-frameworks-quick-ui-addons-1.16.1.tar.gz::https://github.com/Sonic-DE/sonic-frameworks-quick-ui-addons/archive/refs/tags/1.16.1.tar.gz
+	sha256sums = f114107002681e6fa92963d0402815f2a6762a6002e657a21d0fa1c1b1c296eb
 
 pkgname = sonic-frameworks-quick-ui-addons
